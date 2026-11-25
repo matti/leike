@@ -18,7 +18,7 @@ export class Clipboard {
     return this.ownChange;
   }
 
-  /** Synchronous, so the keys of a shortcut still go out in its key press handler (ADR-0014). */
+  /** Synchronous, so the keys of a shortcut still go out in its key press handler (ADR-0013). */
   content(): ClipboardContent {
     return contentOf(this.clipboard.get_mimetypes(St.ClipboardType.CLIPBOARD));
   }

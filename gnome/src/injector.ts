@@ -61,7 +61,7 @@ class StandInFocus extends Clutter.InputFocus {
  * The keys go out as input method keys (forward_key). Mutter applies such a
  * key to the modifier state of the application only. So a forwarded Super
  * release clears Super for the application, and the Mutter shortcuts still
- * see the physical key. See ADR-0014.
+ * see the physical key. See ADR-0013.
  */
 export class Injector {
   /** The modifiers whose left key the application has from a restore. */

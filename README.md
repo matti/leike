@@ -25,7 +25,7 @@ In the popup: Up and Down move, Page Up and Page Down move by 10, Enter copies t
 
 Leike sends Ctrl+Shift+C, V and X to a terminal and Ctrl+C, V and X to other windows. The WM_CLASS of the focused window selects the keys. The default terminal list is in the setting `terminal-wm-classes`: org.gnome.Terminal, gnome-terminal-server, org.gnome.Ptyxis, org.gnome.Console, Alacritty, kitty, foot, org.wezfurlong.wezterm, com.mitchellh.ghostty, Terminator, Tilix and dev.kukka.Kukka.
 
-One exception: when the clipboard has an image, paste sends Ctrl+V also to a terminal. The paste of a terminal gives only text, so Ctrl+Shift+V does nothing with an image. A program in the terminal that accepts images reads the image from the clipboard when it gets Ctrl+V. Other programs do their own Ctrl+V action: Bash and Zsh start a quoted insert, where the next key goes into the command line as it is, and Vim starts a visual block. Leike has no setting for this. A spreadsheet cell that also offers a picture of its text is a text paste. See `docs/adr/0016-image-paste-into-a-terminal-sends-ctrl-v.md`.
+One exception: when the clipboard has an image, paste sends Ctrl+V also to a terminal. The paste of a terminal gives only text, so Ctrl+Shift+V does nothing with an image. A program in the terminal that accepts images reads the image from the clipboard when it gets Ctrl+V. Other programs do their own Ctrl+V action: Bash and Zsh start a quoted insert, where the next key goes into the command line as it is, and Vim starts a visual block. Leike has no setting for this. A spreadsheet cell that also offers a picture of its text is a text paste. See `docs/adr/0015-image-paste-into-a-terminal-sends-ctrl-v.md`.
 
 GNOME 46 binds Super+V to the notification list. The preferences window shows the conflict and can remove the GNOME binding.
 
@@ -89,7 +89,7 @@ The bottom of each page shows the version: `Leike v1.2.3` for a release, or `Lei
 
 ## How it works
 
-Wayland has no command that tells an application to copy or paste. So Leike sends Ctrl+C, or Ctrl+Shift+C to a terminal. When you press Super+C, Super is still down, and an application does not copy on Super+Ctrl+C. GNOME Shell keeps one modifier state for its own shortcuts and one for the application. Leike sends its keys as input method keys, and these change only the state of the application: a Super release, then Ctrl+C, then a Super press. The application copies at the key press, and Super stays down for the next shortcut. Super held with V pressed three times pastes three times, and Super held with C and then V copies and pastes. See `docs/adr/0014-copy-paste-cut-send-forwarded-keys-at-the-key-press.md`.
+Wayland has no command that tells an application to copy or paste. So Leike sends Ctrl+C, or Ctrl+Shift+C to a terminal. When you press Super+C, Super is still down, and an application does not copy on Super+Ctrl+C. GNOME Shell keeps one modifier state for its own shortcuts and one for the application. Leike sends its keys as input method keys, and these change only the state of the application: a Super release, then Ctrl+C, then a Super press. The application copies at the key press, and Super stays down for the next shortcut. Super held with V pressed three times pastes three times, and Super held with C and then V copies and pastes. See `docs/adr/0013-copy-paste-cut-send-forwarded-keys-at-the-key-press.md`.
 
 Known limits:
 

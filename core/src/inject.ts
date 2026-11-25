@@ -18,7 +18,7 @@ const actionKeys: Record<ClipboardAction, KeyChord['key']> = {
 /**
  * Terminals take Ctrl+Shift+C/V/X. An image paste into a terminal is Ctrl+V:
  * the paste of a terminal gives only text, and a program in the terminal
- * reads the image from the clipboard when it gets Ctrl+V (ADR-0016).
+ * reads the image from the clipboard when it gets Ctrl+V (ADR-0015).
  * A null wmClass (no focused window) is not a terminal.
  */
 export function keysFor(

@@ -44,6 +44,6 @@ Add these sections only when they give the reader information that the code does
 Write a new ADR. Do not change the decision text of the old ADR. Write the relation in the `Status` line of the two ADRs:
 
 - New ADR: `Status: accepted. Supersedes ADR-0011.` When the old decision stays partly true, name the part: `Status: accepted. This ADR changes one case of ADR-0004: a paste into a terminal when the clipboard has an image.`
-- Old ADR: `Status: superseded by ADR-0014.` Or, when the old decision stays partly true: `Status: accepted. The nested shell in Consequences is superseded by ADR-0012.`
+- Old ADR: `Status: superseded by ADR-0013.` Or, when the old decision stays partly true: `Status: accepted. The nested shell in Consequences is superseded by ADR-0012.`
 
 A code comment refers to a decision as `ADR-NNNN`. `README.md` gives the path of the ADR file.

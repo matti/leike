@@ -7,7 +7,7 @@ A terminal gets Ctrl+Shift+V for a paste (ADR-0004). The paste of a terminal giv
 So when the clipboard has an image, paste sends Ctrl+V also to a terminal. A text paste into a terminal still gets Ctrl+Shift+V, other windows still get Ctrl+V, and copy and cut do not change. There is no setting for this.
 
 - `keysFor` in the core takes the kind of the clipboard content, `image` or `text`. It stays a pure data transform (ADR-0002).
-- The injector gets the kind from a callback at the moment the keys go out. The callback reads the offered mime types with `St.Clipboard.get_mimetypes()`. This call is synchronous, so the keys of a shortcut still go out in its key press handler (ADR-0014).
+- The injector gets the kind from a callback at the moment the keys go out. The callback reads the offered mime types with `St.Clipboard.get_mimetypes()`. This call is synchronous, so the keys of a shortcut still go out in its key press handler (ADR-0013).
 - The content is an image only when the clipboard watcher reads an image (`chooseRead`, the rule of ADR-0008). A spreadsheet cell offers its text and a picture of that text as `image/png`, and its paste stays a text paste.
 - One mechanism covers the two paths. Super+V pastes the content that is on the clipboard now, also an image that another application copied. The popup puts the chosen entry on the clipboard before its delayed keys go out, so the callback sees that entry.
 
