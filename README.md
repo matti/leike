@@ -4,8 +4,6 @@ Leike keeps a history of your clipboard on GNOME. It has the look and the flow o
 
 Design goal is to be fast and to stay out of the way. Super+C, Super+V and Super+X copy, paste and cut in each application, also in a terminal. The history keeps text and images, and it stays after you log out. One shortcut opens the history: type to filter, move with the arrow keys and press Enter.
 
-Leike is in development and has no release yet.
-
 ## Screenshots
 
 ![The Leike history popup](docs/screenshots/popup.png)
